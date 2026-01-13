@@ -7,3 +7,6 @@ function agregarTarea(tarea){
 agregarTarea("Aprender Git");
 
 console.log("Nueva funcionalidad en pruebas");
+
+console.log("ERROR EN PRODUCCIÓN");
+
